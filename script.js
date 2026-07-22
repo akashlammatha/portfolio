@@ -1,0 +1,1 @@
+const arr=['Java Backend Developer','Spring Boot Developer','AWS Learner','DSA Enthusiast'];let i=0,j=0,f=1;setInterval(()=>{let e=document.getElementById('typing');if(f){e.innerHTML=arr[i].slice(0,++j);if(j==arr[i].length)f=0;}else{e.innerHTML=arr[i].slice(0,--j);if(j==0){f=1;i=(i+1)%arr.length}}},100);
